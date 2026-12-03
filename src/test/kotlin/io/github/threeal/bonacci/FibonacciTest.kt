@@ -1,4 +1,4 @@
-package io.github.leonardo.bonacci
+package io.github.threeal.bonacci
 
 import kotlin.test.Test
 import kotlin.test.assertEquals

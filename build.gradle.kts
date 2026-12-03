@@ -8,7 +8,7 @@ plugins {
     application
 }
 
-group = "io.github.leonardo"
+group = "io.github.threeal"
 
 version = "0.1.0"
 
@@ -23,10 +23,10 @@ dependencies {
 
 dependencyLocking { lockAllConfigurations() }
 
-application { mainClass = "io.github.leonardo.bonacci.cli.MainKt" }
+application { mainClass = "io.github.threeal.bonacci.cli.MainKt" }
 
 buildConfig {
-    packageName("io.github.leonardo.bonacci.cli")
+    packageName("io.github.threeal.bonacci.cli")
     buildConfigField("VERSION", version.toString())
 }
 
@@ -36,7 +36,7 @@ kotlin { compilerOptions { allWarningsAsErrors = true } }
 
 kover {
     reports {
-        filters { excludes { packages("io.github.leonardo.bonacci.cli") } }
+        filters { excludes { packages("io.github.threeal.bonacci.cli") } }
         verify { rule { minBound(100) } }
     }
 }
@@ -50,24 +50,18 @@ mavenPublishing {
     pom {
         name = "Bonacci"
         description = project.description
-        url = "https://github.com/leonardo/bonacci"
+        url = "https://github.com/threeal/kotlin-starter"
         licenses {
             license {
                 name = "The Unlicense"
                 url = "https://unlicense.org/"
             }
         }
-        developers {
-            developer {
-                id = "leonardo"
-                name = "Leonardo Bonacci"
-                url = "https://github.com/leonardo"
-            }
-        }
+        developers { developer { name = "Leonardo Bonacci" } }
         scm {
-            url = "https://github.com/leonardo/bonacci"
-            connection = "scm:git:https://github.com/leonardo/bonacci.git"
-            developerConnection = "scm:git:ssh://git@github.com/leonardo/bonacci.git"
+            url = "https://github.com/threeal/kotlin-starter"
+            connection = "scm:git:https://github.com/threeal/kotlin-starter.git"
+            developerConnection = "scm:git:ssh://git@github.com/threeal/kotlin-starter.git"
         }
     }
 }
