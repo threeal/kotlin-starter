@@ -26,7 +26,6 @@ Replace or extend the template files to fit your project:
 
 - **`src/`** — Replace the placeholder library, CLI, and tests with your own code.
 - **`build.gradle.kts`** — Update the group, version, description, and other metadata.
-- **`CLAUDE.md`** — Replace with guidance specific to your project.
 - **`LICENSE`** — Replace with your preferred license, or keep the [Unlicense](https://unlicense.org/).
 - **`README.md`** — Replace with a description of your project.
 - **`settings.gradle.kts`** — Rename the project.
