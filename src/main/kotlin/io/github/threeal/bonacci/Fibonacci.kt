@@ -1,4 +1,4 @@
-package io.github.leonardo.bonacci
+package io.github.threeal.bonacci
 
 /**
  * Generates a Fibonacci sequence up to the given number of terms.
